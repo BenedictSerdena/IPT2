@@ -5,7 +5,7 @@ import Dashboard from './dashboard/Dashboard';
 import Students from './students/Students';
 import Faculty from './faculty/Faculty';
 import SystemSettings from './settings/SystemSettings';
-import Reports from './reports/Reports';
+/*import Reports from './reports/Reports';*/
 import Profile from './profile/Profile';
 
 // Configure axios defaults
@@ -70,8 +70,8 @@ const App = () => {
                 return <Faculty />;
             case 'settings':
                 return <SystemSettings />;
-            case 'reports':
-                return <Reports />;
+            /*case 'reports':
+                return <Reports />;*/
             case 'profile':
                 return <Profile user={user} onUpdate={fetchUser} onLogout={logout} />;
             default:
@@ -105,7 +105,7 @@ const App = () => {
                                         { id: 'students', label: 'Students' },
                                         { id: 'faculty', label: 'Faculty' },
                                         { id: 'settings', label: 'System Settings' },
-                                        { id: 'reports', label: 'Reports' },
+                                        /*{ id: 'reports', label: 'Reports' },*/
                                         { id: 'profile', label: 'My Profile' }
                                     ].map((tab) => (
                                         <button
